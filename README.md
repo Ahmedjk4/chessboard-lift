@@ -5,8 +5,6 @@ A rectangular chess board, with all the pieces, a box to close it, magnets to ho
 - [View the assembled chessboard in 3D](chessboard-preview.stl)
 - [Download the SolidWorks files and STL snapshots](chessboard-lift-cad.zip)
 
-Open `SolidWorks/Assem1.SLDASM` from the extracted ZIP with the part files in the same folder. The browser preview is a simplified view of the assembled geometry.
-
 ![Assembled chessboard and storage box](chessboard.png)
 
 ## Build photos
