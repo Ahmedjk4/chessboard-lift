@@ -7,4 +7,18 @@ A rectangular chess board, with all the pieces, a box to close it, magnets to ho
 
 Open `SolidWorks/Assem1.SLDASM` from the extracted ZIP with the part files in the same folder. The browser preview is a simplified view of the assembled geometry.
 
-![Chessboard assembly rendered from the SolidWorks export](chessboard.png)
+![Assembled chessboard and storage box](chessboard.png)
+
+## Build photos
+
+![Chessboard with the knight and slider in place](chessboard-with-knight.png)
+
+![Early assembly with the first set of pieces](chessboard-early-assembly.png)
+
+![Top view of the checkerboard](chessboard-original-cover.png)
+
+![Checkerboard color layout](chessboard-checker-pattern.png)
+
+![Slider and tile layout during assembly](chessboard-slider-pattern.png)
+
+![Board frame and spring positions](chessboard-frame-and-springs.png)
