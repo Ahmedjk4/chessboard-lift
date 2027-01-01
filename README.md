@@ -19,7 +19,7 @@ I wanted to keep the pieces with the board when putting it away. The lift gave m
 
 - [Editable SolidWorks assembly and parts](SolidWorks/)
 - [STL exports](STL/)
-- [STEP export status](STEP/)
+- [STEP assembly and parts](STEP/)
 - [Interactive assembly preview](chessboard-preview.stl)
 - [Progress STL snapshots](STL/Progress/)
 - [Printables model](https://www.printables.com/model/1961152-chessboard-with-lift-mechanism)
