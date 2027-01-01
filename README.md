@@ -1,19 +1,19 @@
 # Chessboard with lift mechanism
 
-A SolidWorks chessboard with a spring lift, magnet positions for the pieces, and a storage box that fits over the board.
+I designed this chessboard in SolidWorks. The playing surface lifts on springs and lowers so the storage box can fit over the board. The board also has spots for magnets to hold the pieces in place.
 
 ![Assembled chessboard and storage box](chessboard.png)
 
 ## Why I Built This
 
-I wanted to keep the pieces with the board when putting it away. The lift gave me a way to explore how the pieces could sit higher during play and lower into the board when it was time to close the box.
+I wanted to put the chess set away with the pieces still on the board. I used a lift so the pieces could sit higher during a game and drop down when I put the box on.
 
 ## Functions & Components
 
-- Board and tiles — Form the alternating light and dark playing surface.
-- Lift slider — Raises and lowers the playing surface through the spring mechanism.
-- Magnet positions — Help hold the pieces on their squares.
-- Storage box — Fits over the board when the pieces are lowered.
+- The light and dark tiles make up the playing surface.
+- The slider and springs move the playing surface up and down.
+- Magnets help keep the pieces on their squares.
+- The storage box fits over the board once the pieces are lowered.
 
 ## CAD files
 
@@ -25,7 +25,6 @@ I wanted to keep the pieces with the board when putting it away. The lift gave m
 - [Printables model](https://www.printables.com/model/1961152-chessboard-with-lift-mechanism)
 
 ## Build photos
-
 
 ![Chessboard with the knight and slider in place](chessboard-with-knight.png)
 
@@ -41,7 +40,7 @@ I wanted to keep the pieces with the board when putting it away. The lift gave m
 
 ### Build status
 
-- CAD design. Physical fit and operation have not been verified.
+This is a CAD model. I haven't tested the fit or the lift.
 
 ### Hack Club Phantom
 
