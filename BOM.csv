@@ -1,0 +1,20 @@
+Part Name,STEP File,Quantity,Key Dimensions (mm),Unit,Recommended Material,Solid PLA per Part (g),Est. Unit Price (USD),Est. Line Total (USD),Vendor,Vendor Link
+Board frame,1.The Board.STEP,1,210.00 x 30.00 x 210.00,pcs,PLA,401.77,20.09,20.09,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Dark square,2. Piece location.STEP,32,25.00 x 25.00 x 22.64,pcs,PLA,0.86,0.04,1.38,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Light square,3. Piece location - White.STEP,32,25.00 x 25.00 x 22.64,pcs,PLA,0.86,0.04,1.38,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Lift slider,4.The slider.STEP,1,200.00 x 15.00 x 218.45,pcs,PLA,29.98,1.50,1.50,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Storage box,The box of the chess table.STEP,1,220.00 x 50.00 x 220.00,pcs,PLA,761.36,38.07,38.07,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Pawn (light),5. Pawn.STEP,8,11.71 x 19.31 x 11.71,pcs,PLA,0.73,0.04,0.29,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Pawn (dark),5. Pawn - Black.STEP,8,11.71 x 19.31 x 11.71,pcs,PLA,0.73,0.04,0.29,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Rook (light),6. Rook.STEP,2,11.66 x 17.90 x 11.66,pcs,PLA,0.75,0.04,0.07,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Rook (dark),6. Rook - Black.STEP,2,11.66 x 17.90 x 11.66,pcs,PLA,0.75,0.04,0.07,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+King (light),7. King.STEP,1,11.71 x 25.00 x 11.71,pcs,PLA,0.87,0.04,0.04,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+King (dark),7. King - Black.STEP,1,11.71 x 25.00 x 11.71,pcs,PLA,0.87,0.04,0.04,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Queen (light),"8, Queen.STEP",1,11.76 x 20.14 x 11.76,pcs,PLA,0.73,0.04,0.04,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Queen (dark),"8, Queen - Black.STEP",1,11.76 x 20.14 x 11.76,pcs,PLA,0.73,0.04,0.04,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Bishop (light),9. Bishop.STEP,2,11.93 x 21.79 x 11.93,pcs,PLA,0.78,0.04,0.08,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Bishop (dark),9. Bishop - Black.STEP,2,11.93 x 21.79 x 11.93,pcs,PLA,0.78,0.04,0.08,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Knight (light),10. Knight.STEP,2,14.23 x 22.41 x 13.88,pcs,PLA,0.92,0.05,0.09,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Knight (dark),10. Knight - Black.STEP,2,14.23 x 22.41 x 13.88,pcs,PLA,0.92,0.05,0.09,Hack Club Print Legion,https://printlegion.hackclub.com/docs/printers
+Lift springs,,TBD,Match the spring seats,pcs,Metal,,,,,
+Piece magnets,,TBD,Match the magnet recesses,pcs,Magnet,,,,,
